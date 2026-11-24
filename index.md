@@ -3,15 +3,15 @@
 ## Bio
 I am a sophomore standing first-year student who is double majoring in math and data science at Oregon State University (Go Beavs!) and graduated from Newport High in Newport, Oregon, with the full International Baccalaureate (IB) diploma. For the IB diploma, I had to write an individual research paper, which I built and wrote about a Markov chain run expectancy statistical model for the 2025 San Francisco Giants based on the data collected from that season. My interest in data science stems from my passion and experience in baseball–which I’ve played for over 12 years–and my aunt’s success in the statistics field as a freelancer for pharmaceutical studies. I enjoy activities outside of studying, such as baseball (I am on the club baseball team here at Oregon State), basketball (I plan on playing intramural), rock climbing, and surfing. 
 
- ## Skills
+## Skills
 - Statistical modeling
 - Data visualization
 - Experience in Microsoft Excel
 - Time management
 - Critical thinking
 
- ## Projects
-Projects in progress, check back soon!
+## Projects
+Markov Chain Expected Runs Model for the 2025 San Francisco Giants
 
 ## Career Goals
 Earning a PhD in statistics is the ultimate link to my passion for analysis, technical skills, and long-term entrepreneurship aspirations. While I am currently working on a dual Bachelor of Science in data science and mathematics at Oregon State University, I plan on completing the accelerated Master's degree program in statistics. Pursuing a doctorate will let me shift from applying statistical frameworks to building new ones.
