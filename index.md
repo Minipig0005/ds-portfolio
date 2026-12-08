@@ -1,4 +1,5 @@
 # Jordan Ingalls
+| jordancingalls@gmail.com | (541)-961-6346 | 1235 Ne Lakewood DR, Newport, OR | linkedin.com/in/jordancingalls/|
 
 ## Bio
 I am a sophomore standing first-year student who is double majoring in math and data science at Oregon State University (Go Beavs!) and graduated from Newport High in Newport, Oregon, with the full International Baccalaureate (IB) diploma. For the IB diploma, I had to write an individual research paper, which I built and wrote about a Markov chain run expectancy statistical model for the 2025 San Francisco Giants based on the data collected from that season. My interest in data science stems from my passion and experience in baseball–which I’ve played for over 12 years–and my aunt’s success in the statistics field as a freelancer for pharmaceutical studies. I enjoy activities outside of studying, such as baseball (I am on the club baseball team here at Oregon State), basketball (I plan on playing intramural), rock climbing, and surfing. 
